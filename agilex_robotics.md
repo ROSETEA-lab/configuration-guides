@@ -25,8 +25,10 @@ git clone https://github.com/ROSETEA-lab/scout_ros2
 
 ln -s ~/git/scout_ros2/scout_base <path_of_your_ros2_workspace>/scout_base
 ln -s ~/git/scout_ros2/scout_msgs <path_of_your_ros2_workspace>/src/scout_msgs
-# Bunker and Bunker Pro case
+# Bunker and Bunker Pro case under Humble
 git clone https://github.com/ROSETEA-lab/bunker_ros2
+# Bunker and Bunker Pro case under Jazzy
+git clone -b jazzy https://github.com/agilexrobotics/bunker_ros2/
 
 ln -s ~/git/bunker_ros2/scout_base <path_of_your_ros2_workspace>/bunker_base
 ln -s ~/git/bunker_ros2/scout_msgs <path_of_your_ros2_workspace>/src/bunker_msgs
